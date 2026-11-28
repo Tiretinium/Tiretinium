@@ -15,58 +15,58 @@
     <text x="100" y="92" font-size="11" class="dim" letter-spacing="2">JEU</text><text x="546" y="92" font-size="11" text-anchor="middle" class="dim" letter-spacing="2">CONSOLE</text><text x="600" y="92" font-size="11" class="dim" letter-spacing="2">TEMPS DE JEU</text><text x="1148" y="92" font-size="11" text-anchor="end" class="dim" letter-spacing="2">DERNIÈRE PARTIE</text><g opacity="0"><set attributeName="opacity" to="1" begin="0.30s" fill="freeze"/>
       <rect x="56" y="104" width="26" height="22" rx="3" fill="none" stroke="#3dff86" stroke-width="1.6"/>
       <circle cx="69" cy="115" r="5" fill="none" stroke="#3dff86" stroke-width="1.4"/>
-      <text x="100" y="122" font-size="17">Grand Theft Auto VI</text>
+      <text x="100" y="122" font-size="17">Gran Turismo® 7</text>
       <rect x="520" y="105" width="52" height="22" rx="3" fill="none" stroke="#1d7a43"/>
       <text x="546" y="121" font-size="13" text-anchor="middle" class="b">PS</text>
       <rect x="600" y="109" width="0" height="12" fill="#2fb866">
-        <animate attributeName="width" from="0" to="159.7" begin="0.30s" dur=".6s" fill="freeze"/></rect>
-      <text x="832" y="122" font-size="15">35 h</text>
+        <animate attributeName="width" from="0" to="13.9" begin="0.30s" dur=".6s" fill="freeze"/></rect>
+      <text x="832" y="122" font-size="15">49 h</text>
       <text x="1148" y="122" font-size="14" text-anchor="end" class="dim">28/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="0.55s" fill="freeze"/>
       <rect x="56" y="148" width="26" height="22" rx="3" fill="none" stroke="#3dff86" stroke-width="1.6"/>
       <circle cx="69" cy="159" r="5" fill="none" stroke="#3dff86" stroke-width="1.4"/>
-      <text x="100" y="166" font-size="17">Crunchyroll</text>
+      <text x="100" y="166" font-size="17">BeamNG.drive</text>
       <rect x="520" y="149" width="52" height="22" rx="3" fill="none" stroke="#1d7a43"/>
       <text x="546" y="165" font-size="13" text-anchor="middle" class="b">PS</text>
       <rect x="600" y="153" width="0" height="12" fill="#2fb866">
-        <animate attributeName="width" from="0" to="171.6" begin="0.55s" dur=".6s" fill="freeze"/></rect>
-      <text x="832" y="166" font-size="15">37 h</text>
-      <text x="1148" y="166" font-size="14" text-anchor="end" class="dim">22/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="0.80s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="0.9" begin="0.55s" dur=".6s" fill="freeze"/></rect>
+      <text x="832" y="166" font-size="15">3 h</text>
+      <text x="1148" y="166" font-size="14" text-anchor="end" class="dim">28/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="0.80s" fill="freeze"/>
       <rect x="56" y="192" width="26" height="22" rx="3" fill="none" stroke="#3dff86" stroke-width="1.6"/>
       <circle cx="69" cy="203" r="5" fill="none" stroke="#3dff86" stroke-width="1.4"/>
-      <text x="100" y="210" font-size="17">Persona 3 Reload</text>
+      <text x="100" y="210" font-size="17">Rocket League®</text>
       <rect x="520" y="193" width="52" height="22" rx="3" fill="none" stroke="#1d7a43"/>
       <text x="546" y="209" font-size="13" text-anchor="middle" class="b">PS</text>
       <rect x="600" y="197" width="0" height="12" fill="#2fb866">
-        <animate attributeName="width" from="0" to="55.8" begin="0.80s" dur=".6s" fill="freeze"/></rect>
-      <text x="832" y="210" font-size="15">12 h</text>
-      <text x="1148" y="210" font-size="14" text-anchor="end" class="dim">17/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="1.05s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="220.0" begin="0.80s" dur=".6s" fill="freeze"/></rect>
+      <text x="832" y="210" font-size="15">780 h</text>
+      <text x="1148" y="210" font-size="14" text-anchor="end" class="dim">28/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="1.05s" fill="freeze"/>
       <rect x="56" y="236" width="26" height="22" rx="3" fill="none" stroke="#3dff86" stroke-width="1.6"/>
       <circle cx="69" cy="247" r="5" fill="none" stroke="#3dff86" stroke-width="1.4"/>
-      <text x="100" y="254" font-size="17">Gran Turismo® 7</text>
+      <text x="100" y="254" font-size="17">Grand Theft Auto VI</text>
       <rect x="520" y="237" width="52" height="22" rx="3" fill="none" stroke="#1d7a43"/>
       <text x="546" y="253" font-size="13" text-anchor="middle" class="b">PS</text>
       <rect x="600" y="241" width="0" height="12" fill="#2fb866">
-        <animate attributeName="width" from="0" to="220.0" begin="1.05s" dur=".6s" fill="freeze"/></rect>
-      <text x="832" y="254" font-size="15">48 h</text>
-      <text x="1148" y="254" font-size="14" text-anchor="end" class="dim">17/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="1.30s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="10.0" begin="1.05s" dur=".6s" fill="freeze"/></rect>
+      <text x="832" y="254" font-size="15">36 h</text>
+      <text x="1148" y="254" font-size="14" text-anchor="end" class="dim">28/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="1.30s" fill="freeze"/>
       <rect x="56" y="280" width="26" height="22" rx="3" fill="none" stroke="#3dff86" stroke-width="1.6"/>
       <circle cx="69" cy="291" r="5" fill="none" stroke="#3dff86" stroke-width="1.4"/>
-      <text x="100" y="298" font-size="17">007 First Light</text>
+      <text x="100" y="298" font-size="17">Crunchyroll</text>
       <rect x="520" y="281" width="52" height="22" rx="3" fill="none" stroke="#1d7a43"/>
       <text x="546" y="297" font-size="13" text-anchor="middle" class="b">PS</text>
       <rect x="600" y="285" width="0" height="12" fill="#2fb866">
-        <animate attributeName="width" from="0" to="62.0" begin="1.30s" dur=".6s" fill="freeze"/></rect>
-      <text x="832" y="298" font-size="15">14 h</text>
-      <text x="1148" y="298" font-size="14" text-anchor="end" class="dim">14/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="1.55s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="10.6" begin="1.30s" dur=".6s" fill="freeze"/></rect>
+      <text x="832" y="298" font-size="15">37 h</text>
+      <text x="1148" y="298" font-size="14" text-anchor="end" class="dim">22/11/2026</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="1.55s" fill="freeze"/>
       <rect x="56" y="324" width="26" height="22" rx="3" fill="none" stroke="#3dff86" stroke-width="1.6"/>
       <circle cx="69" cy="335" r="5" fill="none" stroke="#3dff86" stroke-width="1.4"/>
-      <text x="100" y="342" font-size="17">BeamNG.drive</text>
+      <text x="100" y="342" font-size="17">Persona 3 Reload</text>
       <rect x="520" y="325" width="52" height="22" rx="3" fill="none" stroke="#1d7a43"/>
       <text x="546" y="341" font-size="13" text-anchor="middle" class="b">PS</text>
       <rect x="600" y="329" width="0" height="12" fill="#2fb866">
-        <animate attributeName="width" from="0" to="11.4" begin="1.55s" dur=".6s" fill="freeze"/></rect>
-      <text x="832" y="342" font-size="15">2 h</text>
-      <text x="1148" y="342" font-size="14" text-anchor="end" class="dim">14/11/2026</text></g>
+        <animate attributeName="width" from="0" to="3.4" begin="1.55s" dur=".6s" fill="freeze"/></rect>
+      <text x="832" y="342" font-size="15">12 h</text>
+      <text x="1148" y="342" font-size="14" text-anchor="end" class="dim">17/11/2026</text></g>
   </g>
   <rect x="20" y="20" width="1160" height="376" rx="22" fill="url(#scan)"/>
   <rect x="20" y="20" width="1160" height="376" rx="22" fill="none" stroke="#1d7a43" stroke-opacity=".5" stroke-width="1.5"/>
